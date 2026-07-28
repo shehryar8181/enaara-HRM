@@ -191,6 +191,14 @@ td.dt-control, th.dt-control {
    ============================================ */
 
 /* Main Color Utilities */
+.card {
+    background: rgba(255, 255, 255, 0) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.249);
+    backdrop-filter: blur(30px) !important;
+    -webkit-backdrop-filter: blur(30px);
+}
+
 .bg-main {
     background-color: var(--main-color) !important;
     color: var(--light-color) !important;
@@ -235,14 +243,6 @@ td.dt-control, th.dt-control {
 /* ============================================
    COMMON COMPONENTS
    ============================================ */
-
-.card {
-    background: rgba(255, 255, 255, 0) !important;
-    border-radius: 16px !important;
-    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.249);
-    backdrop-filter: blur(30px) !important;
-    -webkit-backdrop-filter: blur(30px);
-}
 
 .card-header {
     background-color: transparent !important;
